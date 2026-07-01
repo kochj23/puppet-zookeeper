@@ -1,0 +1,59 @@
+{
+  "name": "jlondon-zookeeper",
+  "version": "0.1.0",
+  "author": "Justice London",
+  "summary": "Puppet zookeeper cluster module",
+  "license": "Apache-2.0",
+  "source": "https://github.com/justicel/puppet-zookeeper.git",
+  "project_page": "https://github.com/justicel/puppet-zookeeper",
+  "issues_url": "https://github.com/justicel/puppet-zookeeper/issues",
+  "description": "Module which allows you to simply install/configure an entire zookeeper cluster.",
+  "tags": [
+    "zookeeper",
+    "cluster",
+    "apache",
+    "coordination"
+  ],
+  "dependencies": [
+    {
+      "name": "ripienaar/concat",
+      "version_requirement": ">= 0.2.0"
+    }
+  ],
+  "operatingsystem_support": [
+    {
+      "operatingsystem": "RedHat",
+      "operatingsystemrelease": [
+        "6",
+        "7"
+      ]
+    },
+    {
+      "operatingsystem": "CentOS",
+      "operatingsystemrelease": [
+        "6",
+        "7"
+      ]
+    },
+    {
+      "operatingsystem": "Debian",
+      "operatingsystemrelease": [
+        "7",
+        "8"
+      ]
+    },
+    {
+      "operatingsystem": "Ubuntu",
+      "operatingsystemrelease": [
+        "12.04",
+        "14.04"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "name": "puppet",
+      "version_requirement": ">= 3.0.0"
+    }
+  ]
+}
